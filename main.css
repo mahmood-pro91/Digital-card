@@ -1,0 +1,43 @@
+:root{
+    --cherry-blossom-pink: #edafb8ff;
+    --champagne-pink: #f7e1d7ff;
+    --timberwolf: #dedbd2ff;
+    --ash-gray: #b0c4b1ff;
+    --outer-space: #4a5759ff;
+    
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+.root{
+    text-align: center;
+    display: flex;
+    width: 350px;
+    margin:100px auto;
+    justify-content: space-between;
+    padding: 20px;
+    border-radius:10px;
+    box-shadow: 2px 2px 2px grey;
+    background-color: var(--ash-gray);
+    border-bottom:5px solid var(--outer-space) ;
+    transition: all ease .6s;
+    
+}
+.root:hover{
+    background-color:var(--timberwolf);
+    scale: 1.1;
+}
+.avatar{
+    width: 150px;
+    border-radius: 50%;
+}
+.info{
+    color: #004556;
+}
+.color{
+    
+}
